@@ -30,12 +30,9 @@ try:
             input_price=2 / 1_000_000,
             output_price=10 / 1_000_000,
         )
-except LangfuseError as e:
-    if '' in str(e):
-        print()
-        print('Error creating model. It already exists...')
-    else:
-        raise e
+except Exception as e:
+    print()
+    print(f'Could not create model in Langfuse (create it in the UI): {e}')
 
 # state
 

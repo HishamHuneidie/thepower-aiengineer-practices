@@ -1,7 +1,10 @@
 """Practice managing prompts and their versions"""
 
 # imports
+from dotenv import load_dotenv
 from langfuse import get_client
+
+load_dotenv()
 
 fuse = get_client()
 
@@ -34,3 +37,11 @@ prompt2_dev_v2 = fuse.create_prompt(
     prompt='Answer this question clearly and detailled: {{question}}',
     labels=['dev'],
 )
+# use prompts
+
+prod_prompt = fuse.get_prompt('car-assistant', label='prod')
+dev_prompt = fuse.get_prompt('car-assistant', label='dev')
+
+print()
+print(f'prod (v{prod_prompt.version}): {prod_prompt.compile(question="What is the cost of the car ford?")}')
+print(f'dev  (v{dev_prompt.version}): {dev_prompt.compile(question="What is the cost of the car ford?")}')
