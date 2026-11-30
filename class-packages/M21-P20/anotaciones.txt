@@ -1,0 +1,2 @@
+ejemplo de chat final: https://chatbot-tienda.bluehill-9e87782c.swedencentral.azurecontainerapps.io/
+codigo ejemplo chat final: https://github.com/ignaciothepower/proyecto-final
