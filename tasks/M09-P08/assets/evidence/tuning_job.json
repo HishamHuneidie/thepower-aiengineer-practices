@@ -1,0 +1,314 @@
+{
+  "project": "gen-lang-client-0779997428",
+  "tuning_location": "europe-west4",
+  "base_model": "gemini-3.1-flash-lite",
+  "epochs": null,
+  "launched_at": "2026-12-01T16:20:39+00:00",
+  "finished_at": "2026-12-01T16:53:55+00:00",
+  "saved_at": "2026-12-01T16:53:55+00:00",
+  "job_name": "projects/584480217219/locations/europe-west4/tuningJobs/2097459785946365952",
+  "state": "JobState.JOB_STATE_SUCCEEDED",
+  "tuned_model": {
+    "model": "projects/584480217219/locations/eu/models/7488641755387002880@1",
+    "endpoint": "projects/584480217219/locations/eu/endpoints/4173288742200541184",
+    "checkpoints": [
+      {
+        "checkpoint_id": "1",
+        "epoch": 5,
+        "step": 16,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/1867445732986847232"
+      },
+      {
+        "checkpoint_id": "2",
+        "epoch": 9,
+        "step": 32,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/8294082401244545024"
+      },
+      {
+        "checkpoint_id": "3",
+        "epoch": 13,
+        "step": 48,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/6479131751414235136"
+      },
+      {
+        "checkpoint_id": "4",
+        "epoch": 17,
+        "step": 64,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/800092621300039680"
+      },
+      {
+        "checkpoint_id": "5",
+        "epoch": 22,
+        "step": 80,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/8834514356529004544"
+      },
+      {
+        "checkpoint_id": "6",
+        "epoch": 26,
+        "step": 96,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/475833448129363968"
+      },
+      {
+        "checkpoint_id": "7",
+        "epoch": 30,
+        "step": 112,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/5087519466556751872"
+      },
+      {
+        "checkpoint_id": "8",
+        "epoch": 34,
+        "step": 128,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/2781676457343057920"
+      },
+      {
+        "checkpoint_id": "9",
+        "epoch": 39,
+        "step": 144,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/5411778639727427584"
+      },
+      {
+        "checkpoint_id": "10",
+        "epoch": 40,
+        "step": 151,
+        "endpoint": "projects/584480217219/locations/eu/endpoints/4173288742200541184"
+      }
+    ]
+  },
+  "raw_job": {
+    "sdk_http_response": {
+      "headers": {
+        "content-type": "application/json; charset=UTF-8",
+        "vary": "Origin, X-Origin, Referer",
+        "content-encoding": "gzip",
+        "date": "Tue, 01 Dec 2026 16:53:55 GMT",
+        "server": "ESF",
+        "x-xss-protection": "0",
+        "x-frame-options": "SAMEORIGIN",
+        "x-content-type-options": "nosniff",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "name": "projects/584480217219/locations/europe-west4/tuningJobs/2097459785946365952",
+    "state": "JOB_STATE_SUCCEEDED",
+    "create_time": "2026-12-01T16:20:41.229515Z",
+    "start_time": "2026-12-01T16:22:00.972194Z",
+    "end_time": "2026-12-01T16:53:26.193624Z",
+    "update_time": "2026-12-01T16:53:26.193624Z",
+    "base_model": "gemini-3.1-flash-lite",
+    "tuned_model": {
+      "model": "projects/584480217219/locations/eu/models/7488641755387002880@1",
+      "endpoint": "projects/584480217219/locations/eu/endpoints/4173288742200541184",
+      "checkpoints": [
+        {
+          "checkpoint_id": "1",
+          "epoch": 5,
+          "step": 16,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/1867445732986847232"
+        },
+        {
+          "checkpoint_id": "2",
+          "epoch": 9,
+          "step": 32,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/8294082401244545024"
+        },
+        {
+          "checkpoint_id": "3",
+          "epoch": 13,
+          "step": 48,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/6479131751414235136"
+        },
+        {
+          "checkpoint_id": "4",
+          "epoch": 17,
+          "step": 64,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/800092621300039680"
+        },
+        {
+          "checkpoint_id": "5",
+          "epoch": 22,
+          "step": 80,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/8834514356529004544"
+        },
+        {
+          "checkpoint_id": "6",
+          "epoch": 26,
+          "step": 96,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/475833448129363968"
+        },
+        {
+          "checkpoint_id": "7",
+          "epoch": 30,
+          "step": 112,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/5087519466556751872"
+        },
+        {
+          "checkpoint_id": "8",
+          "epoch": 34,
+          "step": 128,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/2781676457343057920"
+        },
+        {
+          "checkpoint_id": "9",
+          "epoch": 39,
+          "step": 144,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/5411778639727427584"
+        },
+        {
+          "checkpoint_id": "10",
+          "epoch": 40,
+          "step": 151,
+          "endpoint": "projects/584480217219/locations/eu/endpoints/4173288742200541184"
+        }
+      ]
+    },
+    "supervised_tuning_spec": {
+      "hyper_parameters": {
+        "adapter_size": "ADAPTER_SIZE_FOUR",
+        "epoch_count": 40,
+        "learning_rate_multiplier": 2.0
+      },
+      "training_dataset_uri": "gs://thepower-ai_engineer_2026/m09-p08/train_gemini.jsonl",
+      "validation_dataset_uri": "gs://thepower-ai_engineer_2026/m09-p08/validation_gemini.jsonl"
+    },
+    "tuning_data_stats": {
+      "supervised_tuning_data_stats": {
+        "total_billable_token_count": 21556,
+        "tuning_dataset_example_count": 192,
+        "user_dataset_examples": [
+          {
+            "parts": [
+              {
+                "text": "Mensaje del cliente:\nBuenas, ¿puedo tener dos usuarios con el mismo correo? Quedo a la espera."
+              }
+            ],
+            "role": "user"
+          },
+          {
+            "parts": [
+              {
+                "text": "{\"categoria\": \"acceso\", \"prioridad\": \"baja\"}"
+              }
+            ],
+            "role": "model"
+          },
+          {
+            "parts": [
+              {
+                "text": "Mensaje del cliente:\nHola, quiero cambiar el correo electrónico asociado a mi cuenta."
+              }
+            ],
+            "role": "user"
+          },
+          {
+            "parts": [
+              {
+                "text": "{\"categoria\": \"acceso\", \"prioridad\": \"baja\"}"
+              }
+            ],
+            "role": "model"
+          },
+          {
+            "parts": [
+              {
+                "text": "Mensaje del cliente:\nHola, cancelé la suscripción y me han vuelto a cobrar. ¿Me podéis ayudar?"
+              }
+            ],
+            "role": "user"
+          },
+          {
+            "parts": [
+              {
+                "text": "{\"categoria\": \"facturacion\", \"prioridad\": \"alta\"}"
+              }
+            ],
+            "role": "model"
+          }
+        ],
+        "user_input_token_distribution": {
+          "buckets": [
+            {
+              "count": 15.0,
+              "left": 91.0,
+              "right": 93.0
+            },
+            {
+              "count": 42.0,
+              "left": 94.0,
+              "right": 96.0
+            },
+            {
+              "count": 35.0,
+              "left": 97.0,
+              "right": 98.0
+            },
+            {
+              "count": 68.0,
+              "left": 99.0,
+              "right": 101.0
+            },
+            {
+              "count": 22.0,
+              "left": 102.0,
+              "right": 104.0
+            },
+            {
+              "count": 10.0,
+              "left": 105.0,
+              "right": 106.0
+            }
+          ],
+          "max": 106.0,
+          "mean": 98.52083333333333,
+          "median": 99.0,
+          "min": 91.0,
+          "p5": 92.0,
+          "p95": 105.0,
+          "sum": 18916
+        },
+        "user_message_per_example_distribution": {
+          "buckets": [
+            {
+              "count": 192.0,
+              "left": 2.0,
+              "right": 2.0
+            }
+          ],
+          "max": 2.0,
+          "mean": 2.0,
+          "median": 2.0,
+          "min": 2.0,
+          "p5": 2.0,
+          "p95": 2.0,
+          "sum": 384
+        },
+        "user_output_token_distribution": {
+          "buckets": [
+            {
+              "count": 48.0,
+              "left": 13.0,
+              "right": 13.0
+            },
+            {
+              "count": 144.0,
+              "left": 14.0,
+              "right": 14.0
+            }
+          ],
+          "max": 14.0,
+          "mean": 13.75,
+          "median": 14.0,
+          "min": 13.0,
+          "p5": 13.0,
+          "p95": 14.0,
+          "sum": 2640
+        }
+      }
+    },
+    "experiment": "projects/584480217219/locations/europe-west4/metadataStores/default/contexts/tuning-experiment-20261201082443552188",
+    "tuned_model_display_name": "m09-p08-tickets",
+    "tuning_job_metadata": {
+      "completed_epoch_count": 40
+    }
+  }
+}
