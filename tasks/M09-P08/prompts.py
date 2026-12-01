@@ -22,6 +22,14 @@ def build_user_message(texto: str) -> str:
     return f"Mensaje del cliente:\n{texto}"
 
 
+def build_messages(texto: str) -> list[dict]:
+    """Mensajes system + user en formato chat (Qwen y Claude)."""
+    return [
+        {"role": "system", "content": SYSTEM_PROMPT},
+        {"role": "user", "content": build_user_message(texto)},
+    ]
+
+
 def build_target(row: dict) -> str:
     """Respuesta esperada del modelo: el JSON como texto."""
     return json.dumps(

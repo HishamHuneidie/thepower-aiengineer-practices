@@ -1,3 +1,11 @@
 python-dotenv
 google-cloud-storage
 google-genai
+# Qwen (LoRA local)
+torch
+transformers
+datasets
+trl
+peft
+accelerate
+huggingface_hub
