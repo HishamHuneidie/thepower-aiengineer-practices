@@ -176,6 +176,20 @@ def has_tables(conn: Connection) -> bool:
         return result is not None and result[0] == len(TABLES)
 
 
+def has_expected_dimensions(conn: Connection) -> bool:
+    """Check that the stored vectors match EMBEDDING_DIMENSIONS"""
+
+    result = conn.execute(
+        """
+        SELECT atttypmod FROM pg_attribute
+        WHERE attrelid = to_regclass(%s) AND attname = 'embedding'
+        """,
+        (TABLE_NAME_CHUNKS,)
+    ).fetchone()
+
+    return result is not None and result[0] == int(EMBEDDING_DIMENSIONS)
+
+
 def embed(text: list[str]|str) -> list[float]|list[list[float]]:
     """Convert text to embedding"""
     

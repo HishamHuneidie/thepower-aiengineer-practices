@@ -1,0 +1,668 @@
+{
+  "threshold": 2.0966594219207764,
+  "summary": {
+    "answered_correctly": 7,
+    "with_answer": 14,
+    "rejected_correctly": 6,
+    "without_answer": 6,
+    "accuracy": 0.65
+  },
+  "results": [
+    {
+      "question": "¿Abre la academia los sábados?",
+      "has_answer": true,
+      "answered": true,
+      "correct": true,
+      "top_score": 4.474701404571533,
+      "chunks": [
+        {
+          "id": "801f8c47-778b-4d46-be21-2fdc008262a0",
+          "document": "documents/01_horario.txt",
+          "score": 4.474701404571533,
+          "accepted": true,
+          "content": "ese día no hay atención directa a las personas matriculadas ni se realizan trámites administrativos, como cambios de datos, consultas sobre la matrícula o gestiones relacionadas con el curso básico. Quien necesite algo de la academia en sábado debe esperar a la siguiente jornada de apertura dentro del horario habitual de lunes a viernes. El cierre de los sábados forma parte del calendario normal de la academia y se aplica de manera constante durante todo el periodo del curso, por lo que no es una situación excepcional ni depende de circunstancias puntuales. Por este motivo, se aconseja no dejar para"
+        },
+        {
+          "id": "4c3dc473-4494-4937-a9ca-85fba6fb2773",
+          "document": "documents/01_horario.txt",
+          "score": 3.229374647140503,
+          "accepted": true,
+          "content": "momento de la semana resuelve sus trámites, sin que ello afecte a su seguimiento del curso. De este modo, cada persona puede repartir su tiempo según sus necesidades: dedicar los martes y los jueves a seguir las clases y reservar otros días laborables para los trámites, siempre respetando que la academia Nube cierra a las 18:00 y que los sábados no atiende. En resumen, la academia Nube abre de lunes a viernes de 9:00 a 18:00 y los sábados permanece cerrada. Quien quiera saber cuándo puede realizar una consulta o una gestión debe recordar estas dos ideas: durante la semana"
+        },
+        {
+          "id": "e651300f-1f2f-4412-9b18-0994327d9947",
+          "document": "documents/03_clases.txt",
+          "score": 3.1055805683135986,
+          "accepted": true,
+          "content": "semana, es decir, lunes, miércoles y viernes, no hay clase, y pueden dedicarse a repasar el contenido, leer el material en PDF o resolver dudas con el equipo de la academia. Los sábados la academia Nube está cerrada, de modo que tampoco se realizan gestiones ese día. La regularidad de los martes y jueves ayuda a crear un hábito de estudio constante, algo muy importante para aprovechar bien el curso básico y para alcanzar el nivel de asistencia necesario para obtener el certificado final. Además, al tratarse de un horario semanal repetido, resulta sencillo recordarlo y comunicarlo a familiares o"
+        }
+      ],
+      "response": "Sí, la academia Nube está cerrada los sábados.",
+      "sources": [
+        "documents/01_horario.txt",
+        "documents/03_clases.txt"
+      ]
+    },
+    {
+      "question": "¿A qué hora cierra la academia?",
+      "has_answer": true,
+      "answered": false,
+      "correct": false,
+      "top_score": 1.5968468189239502,
+      "chunks": [
+        {
+          "id": "7ed50816-6240-4afd-9d90-b102bd73412c",
+          "document": "documents/01_horario.txt",
+          "score": 1.5968468189239502,
+          "accepted": false,
+          "content": "cuya respuesta se garantiza en un plazo máximo definido, tal como se explica en el documento dedicado al soporte. Conocer con precisión el horario de apertura y el día de cierre permite evitar desplazamientos o llamadas fuera de hora y aprovechar mejor el tiempo disponible durante la semana. Por último, si alguien duda sobre si la academia está abierta en un día o en una hora determinados, la regla es muy sencilla de recordar: de lunes a viernes, entre las 9:00 y las 18:00, hay atención, y fuera de esa franja, así como durante todo el sábado, la academia Nube"
+        },
+        {
+          "id": "4c3dc473-4494-4937-a9ca-85fba6fb2773",
+          "document": "documents/01_horario.txt",
+          "score": 1.1569857597351074,
+          "accepted": false,
+          "content": "momento de la semana resuelve sus trámites, sin que ello afecte a su seguimiento del curso. De este modo, cada persona puede repartir su tiempo según sus necesidades: dedicar los martes y los jueves a seguir las clases y reservar otros días laborables para los trámites, siempre respetando que la academia Nube cierra a las 18:00 y que los sábados no atiende. En resumen, la academia Nube abre de lunes a viernes de 9:00 a 18:00 y los sábados permanece cerrada. Quien quiera saber cuándo puede realizar una consulta o una gestión debe recordar estas dos ideas: durante la semana"
+        },
+        {
+          "id": "26c7edc6-9f56-4137-a79c-93ff11c1bd77",
+          "document": "documents/01_horario.txt",
+          "score": 0.948364794254303,
+          "accepted": false,
+          "content": "La academia Nube abre de lunes a viernes de 9:00 a 18:00. Este horario de atención se mantiene durante todo el curso y es el mismo para los cinco días laborables de la semana, sin cambios entre una jornada y otra. Durante esas nueve horas las personas matriculadas pueden contactar con la academia, resolver dudas administrativas, consultar el estado de su matrícula y recibir orientación sobre cualquier aspecto del curso básico. Conviene recordar que el horario de apertura se refiere a la atención general de la academia y no debe confundirse con el horario de las clases, que se organizan"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿Cuántas horas al día está abierta la academia?",
+      "has_answer": true,
+      "answered": true,
+      "correct": true,
+      "top_score": 3.9016380310058594,
+      "chunks": [
+        {
+          "id": "26c7edc6-9f56-4137-a79c-93ff11c1bd77",
+          "document": "documents/01_horario.txt",
+          "score": 3.9016380310058594,
+          "accepted": true,
+          "content": "La academia Nube abre de lunes a viernes de 9:00 a 18:00. Este horario de atención se mantiene durante todo el curso y es el mismo para los cinco días laborables de la semana, sin cambios entre una jornada y otra. Durante esas nueve horas las personas matriculadas pueden contactar con la academia, resolver dudas administrativas, consultar el estado de su matrícula y recibir orientación sobre cualquier aspecto del curso básico. Conviene recordar que el horario de apertura se refiere a la atención general de la academia y no debe confundirse con el horario de las clases, que se organizan"
+        },
+        {
+          "id": "5ebaf3bc-4ddb-429f-aa4f-9cf09380e7e2",
+          "document": "documents/01_horario.txt",
+          "score": 3.4467594623565674,
+          "accepted": true,
+          "content": "el trabajo interno de su equipo. Por ello, cuando una persona planifica una consulta, conviene que revise primero estos horarios de atención y elija un momento cómodo dentro de ellos, de manera que pueda recibir una respuesta completa y sin prisas. El horario de lunes a viernes de la academia Nube, de 9:00 a 18:00, abarca los cinco días laborables completos: lunes, martes, miércoles, jueves y viernes. En cifras, la academia permanece abierta nueve horas cada uno de esos días, lo que suma cuarenta y cinco horas de apertura semanal. La hora de apertura es las 9:00 de la mañana"
+        },
+        {
+          "id": "7ed50816-6240-4afd-9d90-b102bd73412c",
+          "document": "documents/01_horario.txt",
+          "score": 2.739239454269409,
+          "accepted": true,
+          "content": "cuya respuesta se garantiza en un plazo máximo definido, tal como se explica en el documento dedicado al soporte. Conocer con precisión el horario de apertura y el día de cierre permite evitar desplazamientos o llamadas fuera de hora y aprovechar mejor el tiempo disponible durante la semana. Por último, si alguien duda sobre si la academia está abierta en un día o en una hora determinados, la regla es muy sencilla de recordar: de lunes a viernes, entre las 9:00 y las 18:00, hay atención, y fuera de esa franja, así como durante todo el sábado, la academia Nube"
+        }
+      ],
+      "response": "La academia Nube está abierta de lunes a viernes de 9:00 a 18:00, lo que significa que está abierta durante 9 horas cada día.",
+      "sources": [
+        "documents/01_horario.txt"
+      ]
+    },
+    {
+      "question": "¿Qué porcentaje de clases tengo que asistir para conseguir el certificado?",
+      "has_answer": true,
+      "answered": true,
+      "correct": true,
+      "top_score": 9.624789237976074,
+      "chunks": [
+        {
+          "id": "7623295a-590e-4fe9-b031-6edeb1b848a9",
+          "document": "documents/06_certificado.txt",
+          "score": 9.624789237976074,
+          "accepted": true,
+          "content": "Para obtener el certificado hay que asistir al 80 por ciento de las clases. Este es el requisito principal que establece la academia Nube para entregar el certificado del curso básico a su alumnado. El porcentaje se calcula sobre el total de clases que forman el curso, de manera que cada sesión cuenta para alcanzar la cifra necesaria. Un 80 por ciento significa que se permite faltar a una parte reducida de las sesiones, pero que la gran mayoría de ellas debe seguirse con regularidad. El objetivo de esta condición es asegurar que quienes reciben el certificado han participado de"
+        },
+        {
+          "id": "8856de4f-344d-421c-9ae1-6f8c6966f1ab",
+          "document": "documents/07_baja.txt",
+          "score": 5.113745212554932,
+          "accepted": true,
+          "content": "algunos aspectos del curso que pueden afectar a la decisión. Para obtener el certificado, que se envía por correo electrónico, hay que asistir al 80 por ciento de las clases, que se imparten los martes y los jueves y duran 60 minutos. Las grabaciones de las clases están disponibles durante 30 días y el material del curso se entrega en formato PDF. Si la razón para pensar en la baja es una dificultad concreta, como un problema de acceso a la plataforma CampusNube o una duda sobre las clases, quizá el equipo de soporte pueda ayudar a resolverla. En cualquier"
+        },
+        {
+          "id": "be81f8dc-2004-4a7f-a151-0c845d830aef",
+          "document": "documents/06_certificado.txt",
+          "score": 4.515328407287598,
+          "accepted": true,
+          "content": "resumen, para obtener el certificado del curso básico de la academia Nube hay que asistir al 80 por ciento de las clases, y el certificado se envía por correo electrónico. Quien se plantee solicitar la baja antes de terminar el curso debe tener en cuenta que, sin alcanzar ese porcentaje de asistencia, no se cumple la condición para recibir el certificado. La baja se solicita escribiendo a baja@nube.example con 7 días de antelación, mientras que las dudas sobre el certificado se dirigen al soporte en ayuda@nube.example. Las clases se celebran los martes y los jueves, duran 60 minutos y se"
+        }
+      ],
+      "response": "Para obtener el certificado del curso básico de la academia Nube, debes asistir al 80 por ciento de las clases.",
+      "sources": [
+        "documents/06_certificado.txt",
+        "documents/07_baja.txt"
+      ]
+    },
+    {
+      "question": "¿Cómo me envían el certificado?",
+      "has_answer": true,
+      "answered": true,
+      "correct": true,
+      "top_score": 2.5616307258605957,
+      "chunks": [
+        {
+          "id": "df527337-7e07-4b6b-9687-2b127e1a4db1",
+          "document": "documents/06_certificado.txt",
+          "score": 2.5616307258605957,
+          "accepted": true,
+          "content": "curso básico. El certificado se envía por correo electrónico. Una vez que la persona ha cumplido el requisito de asistir al 80 por ciento de las clases, la academia Nube le hace llegar el certificado a la dirección de correo electrónico que facilitó durante su matrícula. Esto significa que no es necesario acudir a ningún lugar para recogerlo ni esperar a recibirlo por otros medios, ya que todo el proceso se realiza de forma digital. Por esta razón es muy importante que la dirección de correo registrada sea correcta y que se revise con regularidad. Si una persona cambia de"
+        },
+        {
+          "id": "8856de4f-344d-421c-9ae1-6f8c6966f1ab",
+          "document": "documents/07_baja.txt",
+          "score": 0.10387600213289261,
+          "accepted": false,
+          "content": "algunos aspectos del curso que pueden afectar a la decisión. Para obtener el certificado, que se envía por correo electrónico, hay que asistir al 80 por ciento de las clases, que se imparten los martes y los jueves y duran 60 minutos. Las grabaciones de las clases están disponibles durante 30 días y el material del curso se entrega en formato PDF. Si la razón para pensar en la baja es una dificultad concreta, como un problema de acceso a la plataforma CampusNube o una duda sobre las clases, quizá el equipo de soporte pueda ayudar a resolverla. En cualquier"
+        },
+        {
+          "id": "7623295a-590e-4fe9-b031-6edeb1b848a9",
+          "document": "documents/06_certificado.txt",
+          "score": -0.7946703433990479,
+          "accepted": false,
+          "content": "Para obtener el certificado hay que asistir al 80 por ciento de las clases. Este es el requisito principal que establece la academia Nube para entregar el certificado del curso básico a su alumnado. El porcentaje se calcula sobre el total de clases que forman el curso, de manera que cada sesión cuenta para alcanzar la cifra necesaria. Un 80 por ciento significa que se permite faltar a una parte reducida de las sesiones, pero que la gran mayoría de ellas debe seguirse con regularidad. El objetivo de esta condición es asegurar que quienes reciben el certificado han participado de"
+        }
+      ],
+      "response": "El certificado se envía por correo electrónico a la dirección de correo electrónico que proporcionaste durante tu matrícula.",
+      "sources": [
+        "documents/06_certificado.txt"
+      ]
+    },
+    {
+      "question": "¿Qué hago si el certificado no me llega?",
+      "has_answer": true,
+      "answered": false,
+      "correct": false,
+      "top_score": 0.1494802087545395,
+      "chunks": [
+        {
+          "id": "c6896109-5fad-4fac-84fa-6fb159135432",
+          "document": "documents/06_certificado.txt",
+          "score": 0.1494802087545395,
+          "accepted": false,
+          "content": "archivos adjuntos se clasifican allí por error. En segundo lugar, es necesario comprobar que la dirección de correo electrónico registrada en la matrícula es la que la persona usa habitualmente. Si después de estas comprobaciones el certificado sigue sin aparecer, se puede escribir al equipo de soporte en ayuda@nube.example, indicando el nombre completo, el curso básico y la fecha aproximada de finalización. El equipo de la academia Nube responde en un máximo de 48 horas y revisará el caso para localizar el problema. Aportar toda la información desde el primer mensaje acelera la gestión. También se puede consultar a la"
+        },
+        {
+          "id": "df527337-7e07-4b6b-9687-2b127e1a4db1",
+          "document": "documents/06_certificado.txt",
+          "score": -1.6336911916732788,
+          "accepted": false,
+          "content": "curso básico. El certificado se envía por correo electrónico. Una vez que la persona ha cumplido el requisito de asistir al 80 por ciento de las clases, la academia Nube le hace llegar el certificado a la dirección de correo electrónico que facilitó durante su matrícula. Esto significa que no es necesario acudir a ningún lugar para recogerlo ni esperar a recibirlo por otros medios, ya que todo el proceso se realiza de forma digital. Por esta razón es muy importante que la dirección de correo registrada sea correcta y que se revise con regularidad. Si una persona cambia de"
+        },
+        {
+          "id": "b88f0154-688f-4de5-b508-350fb8fc573d",
+          "document": "documents/06_certificado.txt",
+          "score": -2.1425273418426514,
+          "accepted": false,
+          "content": "que se revise con regularidad. Si una persona cambia de dirección durante el curso, debería comunicarlo cuanto antes al equipo de soporte para que el certificado llegue al buzón adecuado. Recibir el documento por correo electrónico permite guardarlo fácilmente en el ordenador o en el teléfono, imprimirlo si se desea y compartirlo cuando sea necesario, por ejemplo con una empresa o con otra institución a la que se quiera demostrar que se ha realizado el curso básico de la academia Nube. Conviene además conservar el mensaje con el certificado en un lugar seguro, descargar el archivo adjunto y guardar una"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿Cuál es el correo del equipo de soporte?",
+      "has_answer": true,
+      "answered": false,
+      "correct": false,
+      "top_score": 2.026416540145874,
+      "chunks": [
+        {
+          "id": "4ed22abb-8c78-40c1-85b7-a4574ba08d6d",
+          "document": "documents/05_soporte.txt",
+          "score": 2.026416540145874,
+          "accepted": false,
+          "content": "El correo de soporte es ayuda@nube.example. Esta es la dirección a la que debe escribir cualquier persona matriculada en el curso básico de la academia Nube que necesite ayuda con una duda, una incidencia o una consulta general. El soporte por correo electrónico permite explicar el problema con calma, adjuntar capturas de pantalla o documentos y conservar un registro escrito de la conversación, algo muy útil cuando el asunto requiere varias respuestas. Se recomienda utilizar siempre esta dirección para las cuestiones relacionadas con el funcionamiento del curso, el acceso a la plataforma, el material o el certificado, porque el equipo"
+        },
+        {
+          "id": "43f8bf50-e9bf-428b-bd25-aac8c556c67d",
+          "document": "documents/05_soporte.txt",
+          "score": 1.2198548316955566,
+          "accepted": false,
+          "content": "orientará hacia el canal correcto en un máximo de 48 horas. En resumen, el correo de soporte de la academia Nube es ayuda@nube.example y el equipo responde en un máximo de 48 horas. Estas dos ideas deben tenerse presentes siempre que surja un problema durante el curso básico: se escribe a esa dirección y se espera una respuesta dentro de ese plazo. Además del correo, la academia atiende de lunes a viernes de 9:00 a 18:00, mientras que los sábados permanece cerrada. Mantener una comunicación clara, con mensajes completos y bien explicados, es la mejor manera de obtener ayuda rápida."
+        },
+        {
+          "id": "7fe0d922-8d51-45fd-b5d1-a382fb50e291",
+          "document": "documents/05_soporte.txt",
+          "score": -0.6695473790168762,
+          "accepted": false,
+          "content": "la plataforma, el material o el certificado, porque el equipo de soporte de la academia Nube está preparado precisamente para atender ese tipo de mensajes. Escribir a una dirección equivocada, o dividir la misma consulta en varios correos distintos, puede retrasar la respuesta. Por eso conviene reunir toda la información en un único mensaje, redactado de manera ordenada y con un asunto que resuma el tema. De esta forma, el equipo puede identificar enseguida la naturaleza de la consulta y responder con mayor rapidez y precisión. Además, tener un único canal de contacto escrito facilita el seguimiento de las incidencias,"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿En cuánto tiempo responde el soporte?",
+      "has_answer": true,
+      "answered": true,
+      "correct": true,
+      "top_score": 3.5183169841766357,
+      "chunks": [
+        {
+          "id": "12fc3647-f1a1-4320-9452-8ffecb405fa0",
+          "document": "documents/05_soporte.txt",
+          "score": 3.5183169841766357,
+          "accepted": true,
+          "content": "canal de contacto escrito facilita el seguimiento de las incidencias, ya que el equipo puede revisar el historial de mensajes anteriores y evitar que la persona tenga que repetir los mismos datos en cada ocasión. Esto agiliza la atención y mejora la experiencia de todo el alumnado. El equipo de soporte responde en un máximo de 48 horas. Este es el plazo límite que la academia Nube se compromete a respetar para contestar a los mensajes que llegan a ayuda@nube.example, de modo que ninguna consulta debería quedar sin respuesta durante más tiempo. Se trata de un máximo, no de un"
+        },
+        {
+          "id": "3e1a4385-1f29-4ab5-9b7d-7157bcfb93f8",
+          "document": "documents/04_material.txt",
+          "score": 1.0057029724121094,
+          "accepted": false,
+          "content": "rutina de manera constante suele necesitar menos tiempo de repaso al final del curso, porque ha ido consolidando los contenidos semana a semana. Además, así se detectan antes las dudas y pueden plantearse al equipo de soporte con suficiente antelación para recibir respuesta mientras las grabaciones siguen disponibles. Si una persona tiene dificultades con el material del curso o con las grabaciones, puede acudir al equipo de soporte de la academia Nube. El correo de soporte es ayuda@nube.example y el equipo responde en un máximo de 48 horas. Al escribir, conviene explicar con claridad qué documento o qué sesión causa"
+        },
+        {
+          "id": "43f8bf50-e9bf-428b-bd25-aac8c556c67d",
+          "document": "documents/05_soporte.txt",
+          "score": 0.9753789305686951,
+          "accepted": false,
+          "content": "orientará hacia el canal correcto en un máximo de 48 horas. En resumen, el correo de soporte de la academia Nube es ayuda@nube.example y el equipo responde en un máximo de 48 horas. Estas dos ideas deben tenerse presentes siempre que surja un problema durante el curso básico: se escribe a esa dirección y se espera una respuesta dentro de ese plazo. Además del correo, la academia atiende de lunes a viernes de 9:00 a 18:00, mientras que los sábados permanece cerrada. Mantener una comunicación clara, con mensajes completos y bien explicados, es la mejor manera de obtener ayuda rápida."
+        }
+      ],
+      "response": "El equipo de soporte de la academia Nube responde en un máximo de 48 horas.",
+      "sources": [
+        "documents/05_soporte.txt"
+      ]
+    },
+    {
+      "question": "¿Qué datos tengo que incluir al escribir a soporte?",
+      "has_answer": true,
+      "answered": false,
+      "correct": false,
+      "top_score": 0.48806172609329224,
+      "chunks": [
+        {
+          "id": "61363583-68f3-4327-9a75-48cd0aca68a1",
+          "document": "documents/05_soporte.txt",
+          "score": 0.48806172609329224,
+          "accepted": false,
+          "content": "incidencias más complejas. Para que el equipo de soporte pueda ayudar de forma eficaz, es aconsejable incluir ciertos datos en el mensaje enviado a ayuda@nube.example. Lo primero es indicar el nombre completo de la persona matriculada y el curso, que en este caso es el curso básico de Nube. A continuación, hay que describir la consulta con claridad: qué se intentaba hacer, qué ocurrió realmente y desde cuándo sucede. Si el problema afecta a una clase concreta, resulta útil mencionar si fue un martes o un jueves y a qué hora aproximada se produjo. Si se trata de un fallo"
+        },
+        {
+          "id": "e62d1491-f069-4688-90e4-b630734035d9",
+          "document": "documents/08_acceso.txt",
+          "score": -0.8788572549819946,
+          "accepted": false,
+          "content": "recomienda consultar primero la documentación disponible y, si no basta, escribir a soporte. De esta forma el alumnado dispone siempre de una vía clara para resolver incidencias y puede centrarse en lo importante: asistir a las clases, estudiar el material y completar con éxito el curso básico."
+        },
+        {
+          "id": "4ed22abb-8c78-40c1-85b7-a4574ba08d6d",
+          "document": "documents/05_soporte.txt",
+          "score": -2.0017125606536865,
+          "accepted": false,
+          "content": "El correo de soporte es ayuda@nube.example. Esta es la dirección a la que debe escribir cualquier persona matriculada en el curso básico de la academia Nube que necesite ayuda con una duda, una incidencia o una consulta general. El soporte por correo electrónico permite explicar el problema con calma, adjuntar capturas de pantalla o documentos y conservar un registro escrito de la conversación, algo muy útil cuando el asunto requiere varias respuestas. Se recomienda utilizar siempre esta dirección para las cuestiones relacionadas con el funcionamiento del curso, el acceso a la plataforma, el material o el certificado, porque el equipo"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿Con cuántos días de antelación tengo que pedir la baja?",
+      "has_answer": true,
+      "answered": true,
+      "correct": true,
+      "top_score": 4.735502243041992,
+      "chunks": [
+        {
+          "id": "8399f32a-67b7-4655-82dc-e78ebcd0d8e7",
+          "document": "documents/07_baja.txt",
+          "score": 4.735502243041992,
+          "accepted": true,
+          "content": "el equipo de soporte pueda ayudar a resolverla. En cualquier caso, la decisión final corresponde a cada persona. En resumen, para solicitar la baja del curso hay que escribir a baja@nube.example, y la baja debe solicitarse con 7 días de antelación. Seguir estos dos pasos con claridad permite que el procedimiento se realice de forma ordenada, sin retrasos y con constancia escrita. Tomar una decisión meditada y comunicarla con la antelación adecuada beneficia a todas las partes. La persona que se da de baja deja constancia clara de su voluntad, y la academia puede organizar sus registros sin sobresaltos. Si,"
+        },
+        {
+          "id": "4f9f2c33-23e8-4c19-928a-92ce2333d088",
+          "document": "documents/07_baja.txt",
+          "score": 3.9193830490112305,
+          "accepted": true,
+          "content": "El plazo de 7 días permite a la academia organizar la gestión con tranquilidad y evita que las bajas se tramiten de manera improvisada. Por este motivo, quien esté pensando en abandonar el curso debe decidirlo con tiempo y no dejarlo para el último momento. Si la solicitud se envía con menos de 7 días de antelación, no se cumple el plazo establecido, así que es mejor anticiparse. Contar los días con exactitud es sencillo: basta con mirar el calendario, situar la fecha deseada de baja y retroceder una semana completa. Cualquier mensaje enviado después de ese punto ya no"
+        },
+        {
+          "id": "742a1c31-201f-4cbd-b8de-b53fedc8079d",
+          "document": "documents/07_baja.txt",
+          "score": 1.568115472793579,
+          "accepted": false,
+          "content": "completa. Cualquier mensaje enviado después de ese punto ya no respeta la antelación requerida. Recordar este plazo ayuda a evitar malentendidos y garantiza que el procedimiento se realice conforme a las normas del curso. Es habitual que las personas confundan la fecha en que envían el mensaje con la fecha en que desean que la baja sea efectiva, pero son dos cosas distintas. El requisito es que entre ambas haya, como mínimo, 7 días. Dejar un margen adicional evita dudas. Al redactar la solicitud de baja conviene incluir la información que permita identificar con rapidez a la persona y el"
+        }
+      ],
+      "response": "Para solicitar la baja del curso, debes hacerlo con un plazo de 7 días de antelación.",
+      "sources": [
+        "documents/07_baja.txt"
+      ]
+    },
+    {
+      "question": "¿Qué botón tengo que pulsar si olvidé mi contraseña?",
+      "has_answer": true,
+      "answered": false,
+      "correct": false,
+      "top_score": -0.6827425360679626,
+      "chunks": [
+        {
+          "id": "3a87e94c-0e64-439e-a907-dcd8f10c2231",
+          "document": "documents/08_acceso.txt",
+          "score": -0.6827425360679626,
+          "accepted": false,
+          "content": "consiguen iniciar sesión con las credenciales que tienen guardadas. Al pulsarlo, se inicia el procedimiento de recuperación, que permite restablecer el acceso sin necesidad de contactar con nadie ni esperar una respuesta manual. Es una solución rápida y sencilla que la academia Nube pone a disposición de su alumnado para que ningún olvido impida seguir las clases del curso básico. Conviene recordar el nombre exacto del botón, Recuperar acceso, porque es la única vía indicada para recuperar la contraseña. Utilizarlo en cuanto surge el problema evita perder sesiones, algo especialmente importante porque, para obtener el certificado, hay que asistir al"
+        },
+        {
+          "id": "022caec2-7aae-484c-9f06-098cc2888de4",
+          "document": "documents/08_acceso.txt",
+          "score": -1.1456506252288818,
+          "accepted": false,
+          "content": "letras, números y símbolos, y no reutilizar la misma clave en otros servicios. Si se sospecha que alguien más ha accedido a la cuenta, lo más prudente es cambiar la contraseña inmediatamente con el mismo procedimiento y avisar al equipo de soporte para que pueda orientar sobre los pasos de seguridad adecuados. Si después de pulsar el botón Recuperar acceso no se recibe el mensaje con las instrucciones, o si el problema persiste, existen algunas comprobaciones útiles. Lo primero es verificar que la dirección de correo escrita es exactamente la utilizada en la matrícula, sin errores de escritura. También conviene"
+        },
+        {
+          "id": "06f6b2e0-4f61-45f0-97d7-1a70c6066e90",
+          "document": "documents/08_acceso.txt",
+          "score": -1.205166220664978,
+          "accepted": false,
+          "content": "la conexión a internet es estable y cerrar otras aplicaciones que puedan ralentizar el dispositivo. En resumen, las clases se ven en la plataforma CampusNube y, para recuperar la contraseña, hay que pulsar el botón Recuperar acceso. Con estas dos ideas claras, y con el apoyo del equipo de soporte para los casos que lo necesiten, cualquier persona puede mantener su acceso al curso sin interrupciones y seguir su formación con tranquilidad. Por último, si en algún momento surge cualquier duda sobre el funcionamiento de la plataforma, la academia Nube recomienda consultar primero la documentación disponible y, si no basta,"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿Qué hago si no me llega el mensaje para recuperar el acceso?",
+      "has_answer": true,
+      "answered": false,
+      "correct": false,
+      "top_score": 1.5267419815063477,
+      "chunks": [
+        {
+          "id": "022caec2-7aae-484c-9f06-098cc2888de4",
+          "document": "documents/08_acceso.txt",
+          "score": 1.5267419815063477,
+          "accepted": false,
+          "content": "letras, números y símbolos, y no reutilizar la misma clave en otros servicios. Si se sospecha que alguien más ha accedido a la cuenta, lo más prudente es cambiar la contraseña inmediatamente con el mismo procedimiento y avisar al equipo de soporte para que pueda orientar sobre los pasos de seguridad adecuados. Si después de pulsar el botón Recuperar acceso no se recibe el mensaje con las instrucciones, o si el problema persiste, existen algunas comprobaciones útiles. Lo primero es verificar que la dirección de correo escrita es exactamente la utilizada en la matrícula, sin errores de escritura. También conviene"
+        },
+        {
+          "id": "ecd14304-73d3-435b-9f54-94bce678a1c4",
+          "document": "documents/08_acceso.txt",
+          "score": -1.8824365139007568,
+          "accepted": false,
+          "content": "del martes o del jueves con el acceso ya resuelto. El procedimiento para recuperar el acceso a la plataforma CampusNube es sencillo y consta de unos pocos pasos. En primer lugar, se abre la página de entrada de la plataforma y se pulsa el botón Recuperar acceso, situado junto al formulario de inicio de sesión. A continuación, se introduce la dirección de correo electrónico con la que la persona se matriculó en el curso básico, ya que es la que identifica su cuenta. Después, hay que revisar la bandeja de entrada de ese correo, donde llegarán las instrucciones para establecer"
+        },
+        {
+          "id": "cec90e8b-b611-4be2-9fa7-cbca6d7898b7",
+          "document": "documents/08_acceso.txt",
+          "score": -2.3426363468170166,
+          "accepted": false,
+          "content": "utilizada en la matrícula, sin errores de escritura. También conviene esperar unos minutos y revisar de nuevo la bandeja de entrada y la carpeta de correo no deseado. Si nada de esto resuelve la situación, se puede escribir al equipo de soporte de la academia Nube en ayuda@nube.example, explicando qué ocurre y desde cuándo. El equipo responde en un máximo de 48 horas y ayudará a restablecer el acceso. Por seguridad, nunca se debe compartir la contraseña con otras personas ni enviarla por correo, y tampoco hace falta incluirla en los mensajes dirigidos al soporte. La academia atiende además de"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿Tengo que desplazarme a la academia para seguir las clases?",
+      "has_answer": true,
+      "answered": false,
+      "correct": false,
+      "top_score": 1.2513163089752197,
+      "chunks": [
+        {
+          "id": "386b0a0e-781d-402e-9079-724bbd4b09b6",
+          "document": "documents/03_clases.txt",
+          "score": 1.2513163089752197,
+          "accepted": false,
+          "content": "se asimilen poco a poco. Las clases del curso básico se ven en la plataforma CampusNube. Desde esa plataforma el alumnado accede a las sesiones de los martes y los jueves, por lo que no es necesario desplazarse a ningún lugar para seguirlas. Basta con disponer de un dispositivo con conexión a internet y de las credenciales de acceso. Quien tenga problemas para entrar puede utilizar el botón Recuperar acceso, tal como se explica en el documento sobre el acceso a la plataforma. Además de la sesión en directo, las grabaciones de las clases están disponibles durante 30 días, de"
+        },
+        {
+          "id": "c997d13b-dd38-4f8a-9eeb-b70a8591ba2f",
+          "document": "documents/03_clases.txt",
+          "score": -1.9869050979614258,
+          "accepted": false,
+          "content": "centraliza todo lo necesario para seguir el curso, desde las sesiones hasta las grabaciones, y que cualquier problema técnico para entrar puede comunicarse al equipo de soporte, que responde por correo electrónico dentro de un plazo máximo de 48 horas para que nadie pierda sesiones innecesariamente. La asistencia a las clases tiene una relación directa con el certificado del curso básico. Para obtenerlo hay que asistir al 80 por ciento de las clases, y como las sesiones se celebran los martes y los jueves, cada una de ellas cuenta para alcanzar ese porcentaje. Por esta razón se recomienda no faltar"
+        },
+        {
+          "id": "5a6135af-e070-40f3-8d2c-dc3daf6edb82",
+          "document": "documents/07_baja.txt",
+          "score": -2.2712981700897217,
+          "accepted": false,
+          "content": "y la academia puede organizar sus registros sin sobresaltos. Si, tras reflexionar, la persona decide continuar, no necesita hacer nada más: el curso básico sigue su calendario habitual de clases los martes y los jueves."
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿Puedo abrir el material del curso en el móvil?",
+      "has_answer": true,
+      "answered": true,
+      "correct": true,
+      "top_score": 5.549398422241211,
+      "chunks": [
+        {
+          "id": "3605a0f3-6a77-42f8-a7d8-331c31c81209",
+          "document": "documents/04_material.txt",
+          "score": 5.549398422241211,
+          "accepted": true,
+          "content": "El material del curso se entrega en formato PDF. Este formato es uno de los más extendidos y compatibles, y puede abrirse sin dificultad en ordenadores, tabletas y teléfonos móviles mediante cualquier lector habitual. Los documentos que acompañan al curso básico de la academia Nube reúnen los contenidos que se explican durante las clases de los martes y los jueves, organizados de forma ordenada para que cada persona pueda consultarlos con comodidad. Al estar en PDF, el material conserva siempre el mismo aspecto, con independencia del dispositivo o del programa que se utilice para leerlo, y puede imprimirse si el"
+        },
+        {
+          "id": "5817c6af-860e-44d8-b822-547836c4125e",
+          "document": "documents/04_material.txt",
+          "score": -2.6299023628234863,
+          "accepted": false,
+          "content": "que se utilice para leerlo, y puede imprimirse si el alumno prefiere estudiar sobre papel. También permite buscar palabras concretas dentro del texto, subrayar fragmentos importantes o guardar anotaciones personales con las herramientas habituales de lectura. Tener el material en un formato estable y conocido evita problemas de compatibilidad y reduce las consultas técnicas. De este modo, el alumnado puede concentrarse en lo realmente importante, que es comprender los contenidos del curso básico y avanzar a su propio ritmo durante las semanas de formación. Además, el hecho de que el material se entregue en un formato único simplifica su descarga"
+        },
+        {
+          "id": "a91e3991-187d-479e-8629-ae11a5e2b809",
+          "document": "documents/04_material.txt",
+          "score": -2.6571571826934814,
+          "accepted": false,
+          "content": "material se entregue en un formato único simplifica su descarga y su almacenamiento, ya que cada persona puede conservar una copia en su dispositivo y consultarla sin conexión cuando lo necesite. Esta flexibilidad resulta especialmente valiosa para quienes estudian durante desplazamientos o en lugares con una cobertura de internet limitada. Las grabaciones de las clases están disponibles durante 30 días. Cada sesión del curso básico de Nube, que se imparte los martes o los jueves y dura 60 minutos, puede volver a verse dentro de ese plazo, lo que resulta muy útil para repasar una explicación, recuperar una sesión a"
+        }
+      ],
+      "response": "Sí, puedes abrir el material del curso en tu móvil. Como se menciona en el contexto, el formato PDF es muy compatible y se puede abrir sin problemas en ordenadores, tabletas y teléfonos móviles mediante cualquier lector habitual. Esto significa que podrás acceder y consultar el material del curso en tu dispositivo móvil, lo que te permitirá leer y estudiar en cualquier momento y lugar.",
+      "sources": [
+        "documents/04_material.txt"
+      ]
+    },
+    {
+      "question": "¿Hay descuento para estudiantes?",
+      "has_answer": false,
+      "answered": false,
+      "correct": true,
+      "top_score": -3.2490463256835938,
+      "chunks": [
+        {
+          "id": "1b7df273-0f2b-45b0-b809-474040bc4005",
+          "document": "documents/05_soporte.txt",
+          "score": -3.2490463256835938,
+          "accepted": false,
+          "content": "bien explicados, es la mejor manera de obtener ayuda rápida. El soporte forma parte del servicio que recibe el alumnado y está pensado para que nadie se quede bloqueado ante una dificultad técnica o administrativa. Si la duda tiene que ver con el precio, las clases de los martes y jueves, la baja o el acceso a la plataforma, el equipo de soporte puede orientar y remitir al documento adecuado de la academia Nube para encontrar la información detallada que cada persona necesita. Finalmente, conviene recordar que el soporte complementa, pero no sustituye, el estudio autónomo del alumnado. Consultar primero"
+        },
+        {
+          "id": "baf06dfb-72f0-4016-a307-519983bc3856",
+          "document": "documents/02_precio.txt",
+          "score": -3.2536461353302,
+          "accepted": false,
+          "content": "sin prisas ni decisiones precipitadas. De este modo, el precio del curso básico queda establecido de forma sencilla y accesible para todas las personas que quieran informarse antes de inscribirse en la academia Nube, y puede consultarse siempre que sea necesario. El curso básico se paga por transferencia bancaria. La persona interesada debe realizar una transferencia desde su cuenta por el importe de 60 euros, que es el precio del curso básico de Nube. Esta forma de pago es la que figura en la información de la academia Nube y se utiliza para formalizar la matrícula. Al hacer la transferencia,"
+        },
+        {
+          "id": "5382bda6-52d6-4426-8187-68991dbd04b0",
+          "document": "documents/02_precio.txt",
+          "score": -3.3789167404174805,
+          "accepted": false,
+          "content": "que debe recordar cualquier persona interesada en apuntarse: el precio del curso básico es de 60 euros y la forma de pago es la transferencia bancaria. El importe se abona al formalizar la matrícula, y a partir de ese momento el alumnado puede seguir las clases de los martes y los jueves a través de la plataforma CampusNube. Si más adelante una persona decide no continuar con la formación, debe seguir el procedimiento descrito en el documento sobre la baja, que indica el correo al que escribir y la antelación necesaria. Para cualquier otra duda relacionada con el coste, el"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿En qué ciudad está la academia?",
+      "has_answer": false,
+      "answered": false,
+      "correct": true,
+      "top_score": -3.9849021434783936,
+      "chunks": [
+        {
+          "id": "f8f67481-2c84-4cbe-80fc-9d22c8436ea4",
+          "document": "documents/08_acceso.txt",
+          "score": -3.9849021434783936,
+          "accepted": false,
+          "content": "plazo máximo previsto. Una vez dentro de CampusNube, el alumnado del curso básico de Nube puede aprovechar la plataforma durante todo el curso. Las clases se ven allí los martes y los jueves, cada una con una duración de 60 minutos, y las grabaciones permanecen disponibles durante 30 días para repasar los contenidos. El material del curso, que se entrega en formato PDF, acompaña a las sesiones y puede consultarse siempre que haga falta. Como buenas prácticas, se recomienda conectarse unos minutos antes del inicio de cada clase, comprobar que la conexión a internet es estable y cerrar otras aplicaciones"
+        },
+        {
+          "id": "8fa2fb99-1443-48c4-881f-667f8cec3b68",
+          "document": "documents/08_acceso.txt",
+          "score": -4.276508331298828,
+          "accepted": false,
+          "content": "Las clases se ven en la plataforma CampusNube. Esta es la plataforma en línea que utiliza la academia Nube para ofrecer las sesiones del curso básico a todo su alumnado. Desde CampusNube, cada persona matriculada puede seguir las clases de los martes y los jueves, que duran 60 minutos, sin tener que desplazarse a ningún lugar físico. Basta con disponer de un dispositivo con conexión a internet, como un ordenador portátil, una tableta o un teléfono, y de las credenciales de acceso facilitadas al matricularse. La plataforma también es el lugar donde se encuentran las grabaciones de las clases, que"
+        },
+        {
+          "id": "386b0a0e-781d-402e-9079-724bbd4b09b6",
+          "document": "documents/03_clases.txt",
+          "score": -5.06535005569458,
+          "accepted": false,
+          "content": "se asimilen poco a poco. Las clases del curso básico se ven en la plataforma CampusNube. Desde esa plataforma el alumnado accede a las sesiones de los martes y los jueves, por lo que no es necesario desplazarse a ningún lugar para seguirlas. Basta con disponer de un dispositivo con conexión a internet y de las credenciales de acceso. Quien tenga problemas para entrar puede utilizar el botón Recuperar acceso, tal como se explica en el documento sobre el acceso a la plataforma. Además de la sesión en directo, las grabaciones de las clases están disponibles durante 30 días, de"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿Qué nota mínima necesito en el examen final?",
+      "has_answer": false,
+      "answered": false,
+      "correct": true,
+      "top_score": -3.8773624897003174,
+      "chunks": [
+        {
+          "id": "c512f05a-2e9d-478c-b77b-7d77bb09618f",
+          "document": "documents/06_certificado.txt",
+          "score": -3.8773624897003174,
+          "accepted": false,
+          "content": "el requisito desde el comienzo permite fijar una meta clara y medible: llegar al final del curso con una asistencia constante, sin acumular ausencias innecesarias. Así, el certificado deja de ser una incógnita y se convierte en un objetivo alcanzable mediante la regularidad en las sesiones. La asistencia necesaria para el certificado se refiere a las clases del curso básico, que se imparten los martes y los jueves y duran 60 minutos cada una. Por tanto, cada vez que una persona se conecta a la plataforma CampusNube para seguir una sesión, está sumando hacia el 80 por ciento exigido. Es"
+        },
+        {
+          "id": "7623295a-590e-4fe9-b031-6edeb1b848a9",
+          "document": "documents/06_certificado.txt",
+          "score": -4.495810031890869,
+          "accepted": false,
+          "content": "Para obtener el certificado hay que asistir al 80 por ciento de las clases. Este es el requisito principal que establece la academia Nube para entregar el certificado del curso básico a su alumnado. El porcentaje se calcula sobre el total de clases que forman el curso, de manera que cada sesión cuenta para alcanzar la cifra necesaria. Un 80 por ciento significa que se permite faltar a una parte reducida de las sesiones, pero que la gran mayoría de ellas debe seguirse con regularidad. El objetivo de esta condición es asegurar que quienes reciben el certificado han participado de"
+        },
+        {
+          "id": "7e38b679-a16f-4ced-a260-ffcf34bd06aa",
+          "document": "documents/06_certificado.txt",
+          "score": -5.560092449188232,
+          "accepted": false,
+          "content": "y puede aclarar los aspectos que no estén claros. Resolver estas dudas con antelación evita sorpresas desagradables al finalizar el curso y permite corregir a tiempo cualquier problema de asistencia que pudiera poner en riesgo la obtención del certificado. Dado que las sesiones se celebran dos veces por semana, una ausencia aislada no suele comprometer el resultado final, pero las faltas repetidas sí pueden hacerlo. Por eso resulta aconsejable reservar siempre los martes y los jueves y evitar compromisos que coincidan con la clase, especialmente en las primeras semanas del curso básico. El certificado se envía por correo electrónico. Una"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿La academia ofrece un curso de inglés?",
+      "has_answer": false,
+      "answered": false,
+      "correct": true,
+      "top_score": -2.8948681354522705,
+      "chunks": [
+        {
+          "id": "17f02d67-5f4a-4d6b-9f2f-4352418d8acf",
+          "document": "documents/04_material.txt",
+          "score": -2.8948681354522705,
+          "accepted": false,
+          "content": "algunas prefieren leer con calma, otras necesitan escuchar de nuevo la explicación. La academia Nube combina ambas opciones para que el curso básico se adapte a diferentes estilos de estudio y para que el alumnado pueda llegar preparado a cada nueva clase."
+        },
+        {
+          "id": "386b0a0e-781d-402e-9079-724bbd4b09b6",
+          "document": "documents/03_clases.txt",
+          "score": -3.484407663345337,
+          "accepted": false,
+          "content": "se asimilen poco a poco. Las clases del curso básico se ven en la plataforma CampusNube. Desde esa plataforma el alumnado accede a las sesiones de los martes y los jueves, por lo que no es necesario desplazarse a ningún lugar para seguirlas. Basta con disponer de un dispositivo con conexión a internet y de las credenciales de acceso. Quien tenga problemas para entrar puede utilizar el botón Recuperar acceso, tal como se explica en el documento sobre el acceso a la plataforma. Además de la sesión en directo, las grabaciones de las clases están disponibles durante 30 días, de"
+        },
+        {
+          "id": "3e97be1d-2b08-4141-884e-076c5eec7133",
+          "document": "documents/01_horario.txt",
+          "score": -3.8786513805389404,
+          "accepted": false,
+          "content": "gestiones con total normalidad. Quien tenga una duda sobre el contenido del curso o sobre su matrícula puede aprovechar esos días intermedios, como el lunes, el miércoles o el viernes, para escribir o consultar con calma. Además, las clases se siguen a través de la plataforma CampusNube, de manera que el alumnado no necesita coincidir con el horario de apertura para acceder a ellas. Esta separación entre la atención general de la academia y el acceso a las clases facilita que cada persona gestione su tiempo y decida en qué momento de la semana resuelve sus trámites, sin que ello"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿Cuál es el número de teléfono de la academia?",
+      "has_answer": false,
+      "answered": false,
+      "correct": true,
+      "top_score": -0.41771626472473145,
+      "chunks": [
+        {
+          "id": "43f8bf50-e9bf-428b-bd25-aac8c556c67d",
+          "document": "documents/05_soporte.txt",
+          "score": -0.41771626472473145,
+          "accepted": false,
+          "content": "orientará hacia el canal correcto en un máximo de 48 horas. En resumen, el correo de soporte de la academia Nube es ayuda@nube.example y el equipo responde en un máximo de 48 horas. Estas dos ideas deben tenerse presentes siempre que surja un problema durante el curso básico: se escribe a esa dirección y se espera una respuesta dentro de ese plazo. Además del correo, la academia atiende de lunes a viernes de 9:00 a 18:00, mientras que los sábados permanece cerrada. Mantener una comunicación clara, con mensajes completos y bien explicados, es la mejor manera de obtener ayuda rápida."
+        },
+        {
+          "id": "953079e1-06e9-4259-abc9-6795454a4e40",
+          "document": "documents/07_baja.txt",
+          "score": -2.203514337539673,
+          "accepted": false,
+          "content": "Para solicitar la baja del curso hay que escribir al correo baja@nube.example. Esta es la dirección que la academia Nube ha habilitado específicamente para recibir las solicitudes de baja del curso básico, y es distinta de la dirección del equipo de soporte. Utilizar el correo correcto es importante porque permite que la petición llegue directamente a la persona encargada de gestionarla y que no se pierda entre otras consultas generales. La solicitud debe hacerse siempre por escrito, de modo que quede constancia de la fecha en que se envía y del contenido del mensaje. De esta forma, tanto la persona"
+        },
+        {
+          "id": "71ed280f-77fa-4523-91ee-6faf32f3a620",
+          "document": "documents/01_horario.txt",
+          "score": -4.509400844573975,
+          "accepted": false,
+          "content": "La hora de apertura es las 9:00 de la mañana y la hora de cierre es las 18:00, es decir, las seis de la tarde. Esta información resulta útil para las personas que quieren planificar una llamada, un mensaje o una consulta relacionada con su inscripción, porque saben con exactitud en qué momentos hay alguien disponible para atenderlas. También ayuda a quienes combinan el estudio con un trabajo o con otras obligaciones y necesitan reservar un hueco concreto de su jornada para resolver trámites. Si una gestión no es urgente, lo más práctico es dejarla para una hora tranquila del"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    },
+    {
+      "question": "¿Tiene la academia aparcamiento para el alumnado?",
+      "has_answer": false,
+      "answered": false,
+      "correct": true,
+      "top_score": -2.9854743480682373,
+      "chunks": [
+        {
+          "id": "8fa2fb99-1443-48c4-881f-667f8cec3b68",
+          "document": "documents/08_acceso.txt",
+          "score": -2.9854743480682373,
+          "accepted": false,
+          "content": "Las clases se ven en la plataforma CampusNube. Esta es la plataforma en línea que utiliza la academia Nube para ofrecer las sesiones del curso básico a todo su alumnado. Desde CampusNube, cada persona matriculada puede seguir las clases de los martes y los jueves, que duran 60 minutos, sin tener que desplazarse a ningún lugar físico. Basta con disponer de un dispositivo con conexión a internet, como un ordenador portátil, una tableta o un teléfono, y de las credenciales de acceso facilitadas al matricularse. La plataforma también es el lugar donde se encuentran las grabaciones de las clases, que"
+        },
+        {
+          "id": "7ed50816-6240-4afd-9d90-b102bd73412c",
+          "document": "documents/01_horario.txt",
+          "score": -3.901141881942749,
+          "accepted": false,
+          "content": "cuya respuesta se garantiza en un plazo máximo definido, tal como se explica en el documento dedicado al soporte. Conocer con precisión el horario de apertura y el día de cierre permite evitar desplazamientos o llamadas fuera de hora y aprovechar mejor el tiempo disponible durante la semana. Por último, si alguien duda sobre si la academia está abierta en un día o en una hora determinados, la regla es muy sencilla de recordar: de lunes a viernes, entre las 9:00 y las 18:00, hay atención, y fuera de esa franja, así como durante todo el sábado, la academia Nube"
+        },
+        {
+          "id": "26c7edc6-9f56-4137-a79c-93ff11c1bd77",
+          "document": "documents/01_horario.txt",
+          "score": -4.246779918670654,
+          "accepted": false,
+          "content": "La academia Nube abre de lunes a viernes de 9:00 a 18:00. Este horario de atención se mantiene durante todo el curso y es el mismo para los cinco días laborables de la semana, sin cambios entre una jornada y otra. Durante esas nueve horas las personas matriculadas pueden contactar con la academia, resolver dudas administrativas, consultar el estado de su matrícula y recibir orientación sobre cualquier aspecto del curso básico. Conviene recordar que el horario de apertura se refiere a la atención general de la academia y no debe confundirse con el horario de las clases, que se organizan"
+        }
+      ],
+      "response": "No tengo información suficiente en los documentos para responder.",
+      "sources": []
+    }
+  ]
+}

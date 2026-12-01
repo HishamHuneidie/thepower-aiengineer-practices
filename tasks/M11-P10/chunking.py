@@ -16,6 +16,7 @@ from database import (
     insert_document,
     insert_chunk,
     has_tables,
+    has_expected_dimensions,
     create_tables,
 )
 from utils import show_progress
@@ -99,6 +100,10 @@ def count_estimated_chunks() -> int:
 def prepare_chunks(force_recreate: bool=False) -> None:
     """Chunk in case not exists chunks"""
     
+    if has_tables(conn) and not has_expected_dimensions(conn):
+        print(colorize('Embedding dimensions changed, recreating chunks...', 'yellow'))
+        force_recreate = True
+
     if has_tables(conn) and not force_recreate:
         print(colorize('Chunks already exist!!', 'yellow'))
         return
