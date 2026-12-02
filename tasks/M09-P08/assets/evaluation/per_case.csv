@@ -1,0 +1,239 @@
+condition,id,gold_categoria,gold_prioridad,pred_categoria,pred_prioridad,json_valido,esquema_valido,categoria_ok,prioridad_ok,ambas_ok,latency_s,raw_output
+qwen_base,te-001,envio,baja,,,False,False,False,False,False,0.7631531840015668,"```json
+{""categoria"": ""envio"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-002,facturacion,baja,,,False,False,False,False,False,0.22238633499728166,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-003,envio,baja,,,False,False,False,False,False,0.22031981899999664,"```json
+{""categoria"": ""envio"", ""prioridad"": ""media""}
+```"
+qwen_base,te-004,facturacion,media,,,False,False,False,False,False,0.22369883099963772,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-005,acceso,media,,,False,False,False,False,False,0.2319566219994158,"```json
+{""categoria"": ""soporte"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-006,tecnico,media,,,False,False,False,False,False,0.22302939700239222,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-007,tecnico,alta,,,False,False,False,False,False,0.22117991599952802,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-008,facturacion,media,,,False,False,False,False,False,0.22116637299768627,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-009,acceso,alta,,,False,False,False,False,False,0.22305382799822837,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-010,tecnico,media,,,False,False,False,False,False,0.21944700899985037,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-011,envio,baja,envio,alta,True,True,True,False,False,0.17414992000340135,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+qwen_base,te-012,envio,alta,,,False,False,False,False,False,0.22025032799865585,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""media""}
+```"
+qwen_base,te-013,facturacion,baja,,,False,False,False,False,False,0.22205181900062598,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""media""}
+```"
+qwen_base,te-014,acceso,alta,,,False,False,False,False,False,0.22344872300163843,"```json
+{""categoria"": ""envio"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-015,tecnico,alta,,,False,False,False,False,False,0.22269857499850332,"```json
+{""categoria"": ""soporte"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-016,acceso,media,,,False,False,False,False,False,0.22003276100076619,"```json
+{""categoria"": ""envio"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-017,facturacion,baja,,,False,False,False,False,False,0.2197384819992294,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""media""}
+```"
+qwen_base,te-018,acceso,media,,,False,False,False,False,False,0.22304962999987765,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-019,envio,alta,,,False,False,False,False,False,0.22212617799959844,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""media""}
+```"
+qwen_base,te-020,tecnico,media,,,False,False,False,False,False,0.22347106999950483,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-021,facturacion,baja,,,False,False,False,False,False,0.21861823499784805,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""media""}
+```"
+qwen_base,te-022,envio,baja,,,False,False,False,False,False,0.22220817799825454,"```json
+{""categoria"": ""envio"", ""prioridad"": ""media""}
+```"
+qwen_base,te-023,facturacion,media,,,False,False,False,False,False,0.22330959199825884,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-024,tecnico,alta,,,False,False,False,False,False,0.22254340200015577,"```json
+{""categoria"": ""soporte"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-025,envio,alta,,,False,False,False,False,False,0.22245675799786113,"```json
+{""categoria"": ""envio"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-026,envio,alta,,,False,False,False,False,False,0.22222026300005382,"```json
+{""categoria"": ""envio"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-027,tecnico,media,,,False,False,False,False,False,0.23492147200158797,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-028,tecnico,alta,,,False,False,False,False,False,0.2306952810031362,"```json
+{""categoria"": ""envio"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-029,acceso,alta,,,False,False,False,False,False,0.22190739500001655,"```json
+{""categoria"": ""envio"", ""prioridad"": ""alta""}
+```"
+qwen_base,te-030,acceso,media,,,False,False,False,False,False,0.22090431400283705,"```json
+{""categoria"": ""facturacion"", ""prioridad"": ""alta""}
+```"
+qwen_fewshot,te-001,envio,baja,tecnico,media,True,True,False,False,False,0.19403141300062998,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+qwen_fewshot,te-002,facturacion,baja,tecnico,alta,True,True,False,False,False,0.19501807399865356,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-003,envio,baja,envio,baja,True,True,True,True,True,0.19434659800026566,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+qwen_fewshot,te-004,facturacion,media,tecnico,alta,True,True,False,False,False,0.19323810399873764,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-005,acceso,media,tecnico,alta,True,True,False,False,False,0.19218093099698308,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-006,tecnico,media,tecnico,alta,True,True,True,False,False,0.19438721400001668,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-007,tecnico,alta,tecnico,alta,True,True,True,True,True,0.1947238130014739,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-008,facturacion,media,tecnico,media,True,True,False,True,False,0.1927945079987694,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+qwen_fewshot,te-009,acceso,alta,tecnico,alta,True,True,False,True,False,0.19324284799949965,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-010,tecnico,media,tecnico,alta,True,True,True,False,False,0.1915682699982426,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-011,envio,baja,tecnico,media,True,True,False,False,False,0.19253822000246146,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+qwen_fewshot,te-012,envio,alta,tecnico,alta,True,True,False,True,False,0.19400957700054278,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-013,facturacion,baja,tecnico,media,True,True,False,False,False,0.19327087400233722,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+qwen_fewshot,te-014,acceso,alta,tecnico,alta,True,True,False,True,False,0.19357602399759344,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-015,tecnico,alta,tecnico,alta,True,True,True,True,True,0.1911495600033959,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-016,acceso,media,tecnico,alta,True,True,False,False,False,0.19270354399850476,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-017,facturacion,baja,acceso,media,True,True,False,False,False,0.1822405359998811,"{""categoria"": ""acceso"", ""prioridad"": ""media""}"
+qwen_fewshot,te-018,acceso,media,tecnico,alta,True,True,False,False,False,0.19395451600212255,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-019,envio,alta,envio,alta,True,True,True,True,True,0.18080561500028125,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-020,tecnico,media,tecnico,alta,True,True,True,False,False,0.19361908999781008,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-021,facturacion,baja,tecnico,alta,True,True,False,False,False,0.19338424799934728,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-022,envio,baja,envio,baja,True,True,True,True,True,0.1994298509998771,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+qwen_fewshot,te-023,facturacion,media,tecnico,alta,True,True,False,False,False,0.19401845100219361,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-024,tecnico,alta,tecnico,alta,True,True,True,True,True,0.19406467699809582,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-025,envio,alta,envio,media,True,True,True,False,False,0.18063488000188954,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_fewshot,te-026,envio,alta,envio,media,True,True,True,False,False,0.18083118999857106,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_fewshot,te-027,tecnico,media,tecnico,alta,True,True,True,False,False,0.192169890000514,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-028,tecnico,alta,tecnico,alta,True,True,True,True,True,0.19375134399888339,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-029,acceso,alta,tecnico,alta,True,True,False,True,False,0.19403970700295758,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_fewshot,te-030,acceso,media,tecnico,alta,True,True,False,False,False,0.19445123400146258,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_tuned,te-001,envio,baja,envio,baja,True,True,True,True,True,0.397585878999962,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+qwen_tuned,te-002,facturacion,baja,facturacion,baja,True,True,True,True,True,0.302516766001645,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+qwen_tuned,te-003,envio,baja,envio,baja,True,True,True,True,True,0.30356097600088106,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+qwen_tuned,te-004,facturacion,media,facturacion,media,True,True,True,True,True,0.28825455300102476,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+qwen_tuned,te-005,acceso,media,tecnico,alta,True,True,False,False,False,0.3052001290016051,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_tuned,te-006,tecnico,media,envio,media,True,True,False,True,False,0.2815708050002286,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_tuned,te-007,tecnico,alta,tecnico,alta,True,True,True,True,True,0.3037529989996983,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_tuned,te-008,facturacion,media,facturacion,media,True,True,True,True,True,0.27896920099738054,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+qwen_tuned,te-009,acceso,alta,tecnico,media,True,True,False,False,False,0.29323509800087777,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+qwen_tuned,te-010,tecnico,media,envio,media,True,True,False,True,False,0.27490993500032346,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_tuned,te-011,envio,baja,envio,baja,True,True,True,True,True,0.2965310369982035,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+qwen_tuned,te-012,envio,alta,envio,media,True,True,True,False,False,0.27670739499808406,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_tuned,te-013,facturacion,baja,facturacion,baja,True,True,True,True,True,0.29262880600072094,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+qwen_tuned,te-014,acceso,alta,tecnico,media,True,True,False,False,False,0.2944928679971781,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+qwen_tuned,te-015,tecnico,alta,tecnico,alta,True,True,True,True,True,0.29628671200043755,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_tuned,te-016,acceso,media,tecnico,alta,True,True,False,False,False,0.2897686579999572,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_tuned,te-017,facturacion,baja,facturacion,baja,True,True,True,True,True,0.29608916100187344,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+qwen_tuned,te-018,acceso,media,tecnico,alta,True,True,False,False,False,0.2931991850018676,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_tuned,te-019,envio,alta,envio,media,True,True,True,False,False,0.27513451499908115,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_tuned,te-020,tecnico,media,envio,media,True,True,False,True,False,0.2765441990013642,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_tuned,te-021,facturacion,baja,facturacion,baja,True,True,True,True,True,0.29411218200039,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+qwen_tuned,te-022,envio,baja,envio,baja,True,True,True,True,True,0.2977794920007,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+qwen_tuned,te-023,facturacion,media,facturacion,media,True,True,True,True,True,0.27339337499870453,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+qwen_tuned,te-024,tecnico,alta,tecnico,alta,True,True,True,True,True,0.2942255150010169,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_tuned,te-025,envio,alta,envio,media,True,True,True,False,False,0.27711746799832326,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_tuned,te-026,envio,alta,envio,media,True,True,True,False,False,0.278783393001504,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_tuned,te-027,tecnico,media,envio,media,True,True,False,True,False,0.27340405600261874,"{""categoria"": ""envio"", ""prioridad"": ""media""}"
+qwen_tuned,te-028,tecnico,alta,tecnico,alta,True,True,True,True,True,0.29181709800104727,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+qwen_tuned,te-029,acceso,alta,tecnico,media,True,True,False,False,False,0.295466782998119,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+qwen_tuned,te-030,acceso,media,tecnico,alta,True,True,False,False,False,0.29191062500103726,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_base,te-001,envio,baja,envio,baja,True,True,True,True,True,2.1180872810000437,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+gemini_base,te-002,facturacion,baja,facturacion,media,True,True,True,False,False,0.6082229730018298,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_base,te-003,envio,baja,envio,baja,True,True,True,True,True,0.7035008319980989,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+gemini_base,te-004,facturacion,media,facturacion,media,True,True,True,True,True,0.5118516520014964,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_base,te-005,acceso,media,tecnico,alta,True,True,False,False,False,0.6448756369973125,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_base,te-006,tecnico,media,tecnico,media,True,True,True,True,True,0.5852069900029164,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+gemini_base,te-007,tecnico,alta,tecnico,alta,True,True,True,True,True,0.50916686599885,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_base,te-008,facturacion,media,facturacion,media,True,True,True,True,True,0.9216295209989767,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_base,te-009,acceso,alta,acceso,alta,True,True,True,True,True,0.5114527719997568,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_base,te-010,tecnico,media,tecnico,media,True,True,True,True,True,0.8201257639993855,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+gemini_base,te-011,envio,baja,envio,baja,True,True,True,True,True,0.5094378959984169,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+gemini_base,te-012,envio,alta,envio,alta,True,True,True,True,True,0.614345994003088,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+gemini_base,te-013,facturacion,baja,facturacion,media,True,True,True,False,False,0.5121980769981747,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_base,te-014,acceso,alta,acceso,alta,True,True,True,True,True,0.614502733998961,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_base,te-015,tecnico,alta,tecnico,alta,True,True,True,True,True,0.6133952700001828,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_base,te-016,acceso,media,tecnico,alta,True,True,False,False,False,0.4692351839985349,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_base,te-017,facturacion,baja,facturacion,media,True,True,True,False,False,0.497812747998978,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_base,te-018,acceso,media,acceso,alta,True,True,True,False,False,0.570424429999548,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_base,te-019,envio,alta,envio,alta,True,True,True,True,True,0.6138929970002209,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+gemini_base,te-020,tecnico,media,tecnico,media,True,True,True,True,True,0.6114922989982006,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+gemini_base,te-021,facturacion,baja,facturacion,media,True,True,True,False,False,0.6129561070010823,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_base,te-022,envio,baja,envio,baja,True,True,True,True,True,0.512063259997376,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+gemini_base,te-023,facturacion,media,facturacion,media,True,True,True,True,True,0.5304809299996123,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_base,te-024,tecnico,alta,tecnico,alta,True,True,True,True,True,0.5954670350001834,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_base,te-025,envio,alta,envio,alta,True,True,True,True,True,0.5184932989977824,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+gemini_base,te-026,envio,alta,envio,alta,True,True,True,True,True,0.5039336269983323,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+gemini_base,te-027,tecnico,media,tecnico,media,True,True,True,True,True,0.566640021999774,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+gemini_base,te-028,tecnico,alta,tecnico,alta,True,True,True,True,True,0.5590636780034401,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_base,te-029,acceso,alta,acceso,alta,True,True,True,True,True,0.6141711620002752,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_base,te-030,acceso,media,tecnico,alta,True,True,False,False,False,0.48745737499848474,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_tuned,te-001,envio,baja,envio,baja,True,True,True,True,True,1.6813396979996469,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+gemini_tuned,te-002,facturacion,baja,facturacion,baja,True,True,True,True,True,1.4013352500005567,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+gemini_tuned,te-003,envio,baja,envio,baja,True,True,True,True,True,1.2710804720009037,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+gemini_tuned,te-004,facturacion,media,facturacion,media,True,True,True,True,True,0.7467502919971594,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_tuned,te-005,acceso,media,acceso,alta,True,True,True,False,False,0.9513184940005885,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_tuned,te-006,tecnico,media,tecnico,media,True,True,True,True,True,0.9194189800000458,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+gemini_tuned,te-007,tecnico,alta,tecnico,alta,True,True,True,True,True,1.4337115839989565,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_tuned,te-008,facturacion,media,facturacion,media,True,True,True,True,True,0.7062444700022752,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_tuned,te-009,acceso,alta,acceso,alta,True,True,True,True,True,0.8278579450015968,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_tuned,te-010,tecnico,media,tecnico,media,True,True,True,True,True,1.183559813998727,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+gemini_tuned,te-011,envio,baja,envio,baja,True,True,True,True,True,1.069378592997964,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+gemini_tuned,te-012,envio,alta,envio,alta,True,True,True,True,True,0.8748577360020136,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+gemini_tuned,te-013,facturacion,baja,facturacion,baja,True,True,True,True,True,1.0707666070011328,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+gemini_tuned,te-014,acceso,alta,acceso,alta,True,True,True,True,True,0.8184367730027589,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_tuned,te-015,tecnico,alta,tecnico,alta,True,True,True,True,True,0.8739983019986539,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_tuned,te-016,acceso,media,acceso,alta,True,True,True,False,False,0.7638506920011423,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_tuned,te-017,facturacion,baja,facturacion,baja,True,True,True,True,True,0.6139682159991935,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+gemini_tuned,te-018,acceso,media,acceso,alta,True,True,True,False,False,1.2284210530015116,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_tuned,te-019,envio,alta,envio,alta,True,True,True,True,True,0.8189754230006656,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+gemini_tuned,te-020,tecnico,media,tecnico,media,True,True,True,True,True,1.2280788569987635,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+gemini_tuned,te-021,facturacion,baja,facturacion,baja,True,True,True,True,True,0.8050530879991129,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+gemini_tuned,te-022,envio,baja,envio,baja,True,True,True,True,True,0.6278315670024313,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+gemini_tuned,te-023,facturacion,media,facturacion,media,True,True,True,True,True,1.004908943999908,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+gemini_tuned,te-024,tecnico,alta,tecnico,alta,True,True,True,True,True,0.7029448860012053,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_tuned,te-025,envio,alta,envio,alta,True,True,True,True,True,1.0675202930033265,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+gemini_tuned,te-026,envio,alta,envio,alta,True,True,True,True,True,1.3196715700032655,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+gemini_tuned,te-027,tecnico,media,tecnico,media,True,True,True,True,True,0.7171181429985154,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+gemini_tuned,te-028,tecnico,alta,tecnico,alta,True,True,True,True,True,0.8188828330021352,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+gemini_tuned,te-029,acceso,alta,acceso,alta,True,True,True,True,True,1.037454388999322,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+gemini_tuned,te-030,acceso,media,acceso,alta,True,True,True,False,False,0.6000243939997745,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+claude,te-001,envio,baja,envio,baja,True,True,True,True,True,0.7391454909993627,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+claude,te-002,facturacion,baja,facturacion,baja,True,True,True,True,True,0.5164795230011805,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+claude,te-003,envio,baja,envio,baja,True,True,True,True,True,0.4877857299979951,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+claude,te-004,facturacion,media,facturacion,media,True,True,True,True,True,0.48556758600170724,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+claude,te-005,acceso,media,tecnico,alta,True,True,False,False,False,0.5377670079978998,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+claude,te-006,tecnico,media,tecnico,media,True,True,True,True,True,0.48946462700041593,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+claude,te-007,tecnico,alta,tecnico,alta,True,True,True,True,True,0.5343383390027157,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+claude,te-008,facturacion,media,facturacion,media,True,True,True,True,True,0.7937568189990998,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+claude,te-009,acceso,alta,acceso,alta,True,True,True,True,True,0.5358899719976762,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+claude,te-010,tecnico,media,tecnico,media,True,True,True,True,True,0.7161158769995382,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+claude,te-011,envio,baja,envio,baja,True,True,True,True,True,0.5122321929993632,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+claude,te-012,envio,alta,envio,alta,True,True,True,True,True,0.5099870739977632,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+claude,te-013,facturacion,baja,facturacion,baja,True,True,True,True,True,0.5131637919985224,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+claude,te-014,acceso,alta,acceso,alta,True,True,True,True,True,0.5113754999983939,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+claude,te-015,tecnico,alta,tecnico,alta,True,True,True,True,True,0.45259543499923893,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+claude,te-016,acceso,media,tecnico,alta,True,True,False,False,False,0.5698641300004965,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+claude,te-017,facturacion,baja,facturacion,baja,True,True,True,True,True,0.5122228050022386,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+claude,te-018,acceso,media,tecnico,alta,True,True,False,False,False,0.510524245997658,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+claude,te-019,envio,alta,envio,alta,True,True,True,True,True,0.5111504930027877,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+claude,te-020,tecnico,media,tecnico,media,True,True,True,True,True,0.5139186110027367,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+claude,te-021,facturacion,baja,facturacion,baja,True,True,True,True,True,0.5121089040003426,"{""categoria"": ""facturacion"", ""prioridad"": ""baja""}"
+claude,te-022,envio,baja,envio,baja,True,True,True,True,True,0.6131288949982263,"{""categoria"": ""envio"", ""prioridad"": ""baja""}"
+claude,te-023,facturacion,media,facturacion,media,True,True,True,True,True,0.44773028300187434,"{""categoria"": ""facturacion"", ""prioridad"": ""media""}"
+claude,te-024,tecnico,alta,tecnico,alta,True,True,True,True,True,0.4730362560003414,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+claude,te-025,envio,alta,envio,alta,True,True,True,True,True,0.5120715649973135,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+claude,te-026,envio,alta,envio,alta,True,True,True,True,True,0.5103392139972129,"{""categoria"": ""envio"", ""prioridad"": ""alta""}"
+claude,te-027,tecnico,media,tecnico,media,True,True,True,True,True,0.5351821219992416,"{""categoria"": ""tecnico"", ""prioridad"": ""media""}"
+claude,te-028,tecnico,alta,tecnico,alta,True,True,True,True,True,0.4883938310013036,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"
+claude,te-029,acceso,alta,acceso,alta,True,True,True,True,True,0.5109821019977971,"{""categoria"": ""acceso"", ""prioridad"": ""alta""}"
+claude,te-030,acceso,media,tecnico,alta,True,True,False,False,False,0.5116341629982344,"{""categoria"": ""tecnico"", ""prioridad"": ""alta""}"

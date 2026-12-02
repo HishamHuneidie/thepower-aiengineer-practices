@@ -66,6 +66,18 @@ Valores tal como los muestra la consola. La "precisión" de Vertex es la precisi
 - Aun así, la precisión de validación se mantiene estable (0,982–0,992), así que el sobreajuste afecta poco a una salida tan corta (~14 tokens).
 - Se usa el punto de control predeterminado (10). No se ha elegido ningún punto de control mirando el test. Si se quisiera elegir otro, habría que hacerlo con la validación (por ejemplo, el punto 1 por su loss de validación).
 
+## Coste del entrenamiento
+
+Dato real de Facturación de Google Cloud (Informes → SKU, 1 dic 2026, servicio Vertex AI):
+
+| SKU | ID de SKU | Uso | Coste |
+|---|---|---|---|
+| Gemini 3.1 Flash Lite tuning | `8D36-99C2-20D5` | 862.240 tokens de entrenamiento | **2,36 €** |
+
+El uso cuadra con la fórmula de la página de precios: tokens de entrenamiento = tokens del dataset × épocas = 21.556 × 40 = 862.240. Con el precio público (0,003 USD por 1.000 tokens) son unos 2,59 USD; la cifra facturada en euros es la que vale.
+
+Este es solo el coste de **entrenar**. El coste de las predicciones se cuenta aparte, en la evaluación.
+
 ## Capturas
 
 Respuesta completa de la API del trabajo: [`assets/evidence/tuning_job.json`](assets/evidence/tuning_job.json).
@@ -93,3 +105,7 @@ Respuesta completa de la API del trabajo: [`assets/evidence/tuning_job.json`](as
 ### 6. Métricas finales y tabla de los 10 puntos de control
 
 ![Métricas y puntos de control](assets/evidence/06_metricas_y_checkpoints.webp)
+
+### 7. Facturación: coste real del entrenamiento
+
+![Facturación del tuning](assets/evidence/12_facturacion_tuning.webp)

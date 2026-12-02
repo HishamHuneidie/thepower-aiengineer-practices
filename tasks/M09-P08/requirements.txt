@@ -1,6 +1,7 @@
 python-dotenv
 google-cloud-storage
 google-genai
+anthropic
 # Qwen (LoRA local)
 torch
 transformers
