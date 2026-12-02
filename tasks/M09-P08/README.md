@@ -1,4 +1,4 @@
-# Proyecto 8 · Modelos closed-source: Gemini + Claude
+# M09-P08 · Modelos closed-source: Gemini + Claude
 
 Fine-tuning real de **Gemini 3.1 Flash-Lite** en Google Cloud, comparado con **Qwen3-0.6B** (base, few-shot y LoRA) y con **Claude Haiku 4.5** sin ajustar. Las seis condiciones se evalúan sobre los mismos 30 casos de test y con el mismo validador.
 
